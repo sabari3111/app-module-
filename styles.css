@@ -1,0 +1,82 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f4f6fb;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+.app-shell { min-height: 100vh; }
+.hero {
+  color: white;
+  background: linear-gradient(125deg, #172554, #1d4ed8 70%, #3b82f6);
+  padding: 52px 24px 76px;
+}
+.hero-inner, .content { width: min(1060px, 100%); margin: 0 auto; }
+.hero-tag, .eyebrow { font-size: 11px; letter-spacing: .14em; font-weight: 800; }
+.hero-tag { color: #bfdbfe; }
+.hero h1 { font-size: clamp(30px, 5vw, 46px); margin: 12px 0 8px; }
+.hero p { color: #dbeafe; margin: 0; }
+.hero-stats { display: flex; gap: 34px; margin-top: 28px; }
+.hero-stats div { display: grid; gap: 2px; }
+.hero-stats strong { font-size: 23px; }
+.hero-stats span { font-size: 12px; color: #dbeafe; }
+.content { padding: 0 24px 34px; margin-top: -36px; }
+.panel {
+  background: white;
+  border: 1px solid #e7eaf2;
+  border-radius: 16px;
+  box-shadow: 0 10px 28px #1725540a;
+}
+.form { padding: 26px; }
+.section-heading, .records-heading { display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+.eyebrow { color: #64748b; margin: 0 0 5px; }
+h2 { font-size: 22px; margin: 0 0 18px; }
+.section-heading h2, .records-heading h2 { margin-bottom: 18px; }
+label { display: block; font-size: 13px; font-weight: 700; margin: 14px 0 7px; }
+input, textarea {
+  width: 100%; border: 1px solid #d7ddea; border-radius: 9px;
+  padding: 12px 13px; color: #172033; background: #fff; outline: none;
+}
+input:focus, textarea:focus { border-color: #3b82f6; box-shadow: 0 0 0 3px #3b82f61a; }
+input[aria-invalid="true"], textarea[aria-invalid="true"] { border-color: #dc2626; }
+textarea { resize: vertical; }
+.field-error { color: #dc2626; font-size: 12px; margin: 5px 0 0; }
+.form-actions, .record-actions { display: flex; gap: 9px; margin-top: 16px; }
+.primary-button, .secondary-button, .danger-button {
+  border: 0; border-radius: 8px; padding: 10px 15px; font-weight: 700; font-size: 13px;
+}
+.primary-button { background: #1d4ed8; color: white; }
+.secondary-button { background: #eaf0ff; color: #1d4ed8; }
+.danger-button { background: #fff0f0; color: #b91c1c; }
+.primary-button:hover, .secondary-button:hover, .danger-button:hover { filter: brightness(.96); }
+.pill { background: #eff4ff; color: #3157a4; border-radius: 999px; padding: 6px 10px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+.notice { margin: 14px 0; padding: 12px 15px; border-radius: 9px; background: #eff6ff; color: #1d4ed8; font-size: 13px; }
+.success { background: #ecfdf3; color: #15803d; }
+.error-banner { background: #fef2f2; color: #b91c1c; }
+.text-button { border: 0; background: transparent; color: inherit; text-decoration: underline; margin-left: 8px; }
+.records-section { margin-top: 34px; }
+.records-heading { align-items: end; margin-bottom: 17px; }
+.records-heading h2 { margin-bottom: 0; }
+.search-input { max-width: 300px; }
+.record-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.record-card { padding: 20px; min-width: 0; }
+.record-topline { display: flex; justify-content: space-between; align-items: center; }
+.record-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; }
+.record-card h3 { font-size: 16px; line-height: 1.4; margin: 17px 0 8px; overflow-wrap: anywhere; text-transform: capitalize; }
+.record-card > p { color: #64748b; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; min-height: 42px; }
+.record-actions { border-top: 1px solid #eef0f5; padding-top: 12px; }
+.empty-state { padding: 35px; text-align: center; color: #64748b; }
+.empty-state strong { color: #172033; }
+footer { color: #94a3b8; text-align: center; font-size: 12px; padding: 30px 0 10px; }
+@media (max-width: 680px) {
+  .hero { padding: 36px 18px 65px; }
+  .content { padding: 0 14px 25px; }
+  .form { padding: 20px; }
+  .record-grid { grid-template-columns: 1fr; }
+  .records-heading { align-items: stretch; flex-direction: column; }
+  .search-input { max-width: none; }
+}
